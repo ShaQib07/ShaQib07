@@ -7,15 +7,15 @@
 </p>
 
 <p align="center">
-  Senior Mobile Engineer · 7 years · Android · Flutter · KMP
+  Senior Mobile Engineer · 7 years · Android · Kotlin Multiplatform · Flutter · iOS
 </p>
 
-Currently at **Brain Station 23**, shipping features for the **largest telco app in Bangladesh** (23M+ MAU, 99.3% crash-free). I build scalable mobile products with Kotlin, Jetpack Compose, and Clean Architecture — and ship cross-platform apps with Flutter & Kotlin Multiplatform.
+Currently a **Senior Software Engineer at Dynamic Solution Innovators (DSi)**, building a **national-scale government app** used by **~1M people daily**, with hardware-backed security. Previously at **Brain Station 23**, I shipped features for **MyGP — the largest telecom app in Bangladesh** (23M+ MAU, 99.3% crash-free). I build scalable mobile products with Kotlin, Jetpack Compose, and Clean Architecture — and ship cross-platform apps with Flutter & Kotlin Multiplatform.
 
-- 🔭 Working on the largest telco application in Bangladesh · Brain Station 23
+- 🔭 Building a national-scale government app used by ~1M people daily · Dynamic Solution Innovators (DSi)
 - 📱 Building cross-platform apps with Flutter (flutter_bloc · Clean Architecture · FVM)
-- 💬 Ask me about **Android · Kotlin Multiplatform · Flutter**
-- 📫 gsk.shakib.07@gmail.com · [Medium](https://medium.com/@shakib.possesed) · [Resume](https://drive.google.com/file/d/1VFr0qTsB9YfezKXNAe-IzlzrzVviq40h/view?usp=sharing)
+- 💬 Ask me about **Android · Kotlin Multiplatform · Flutter · iOS**
+- 🌐 [Portfolio](https://shaqib07.github.io) · 📫 gsk.shakib.07@gmail.com · ✍️ [Medium](https://medium.com/@shakib.possesed) · 📄 [Resume](https://shaqib07.github.io/assets/Golam-Shakib-Khan-CV.pdf)
 
 ---
 
